@@ -1,0 +1,76 @@
+
+.user-input{
+    display: flex;
+    justify-content: center;
+   
+     
+
+
+  
+ 
+}
+
+.input-form{
+     height: 450px;
+    width: 500px;
+    border: solid 1px grey;
+    border-radius: 6px;
+    margin-top: 30px;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    
+
+    
+}
+
+.label{
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+
+.input{
+    width: 400px;
+    margin: 10px;
+    border-radius: 5px;
+    height: 40px;
+}
+
+.button{
+    height: 32px;
+    width: 132px;
+   margin: 5px;
+   border-width: 0px;
+   border-radius: 5px;
+   cursor: pointer;
+
+}
+.add{
+    background-color: green;
+    color: #fff;
+}
+
+
+
+@media screen and (max-width: 480px) {
+    .input-form {
+        width: 90%;
+        height: auto;
+        padding: 20px 10px;
+    }
+
+    .input {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .button {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .label {
+        font-size: 18px;
+    }
+}

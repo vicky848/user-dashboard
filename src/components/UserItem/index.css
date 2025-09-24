@@ -1,0 +1,61 @@
+.list-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    height: 100%;
+    width: 400px;
+      background-color: #fff;
+     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    margin: 10px auto;
+    margin-top: 20px;
+}
+
+.list-item{
+    p{
+        margin-top: 20px;
+        margin-bottom: 20px;
+
+    }
+}
+
+.button-user-item{
+    height: 30px ;
+    width: 128px;
+    margin: 5px;
+    border-width: 0px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.edit{
+    background-color: blue;
+    color: #fff;
+}
+
+.delete{
+    background-color: rgb(235, 23, 23);
+    color: #fff;
+}
+
+
+/* Responsive */
+
+@media screen and (max-width: 480px) {
+    .list-item {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .list-item p {
+        margin: 8px 0;
+        font-size: 14px;
+    }
+
+    .button-user-item {
+        width: 100%;
+        margin: 5px 0;
+        height: 35px;
+    }
+}

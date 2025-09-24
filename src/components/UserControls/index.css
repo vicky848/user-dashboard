@@ -1,0 +1,44 @@
+.user-control-container{
+    display: flex;
+    justify-content: center;
+}
+
+.user-controls{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    width: 700px;
+    border: solid 1px grey;
+    margin-top: 30px;
+    border-radius: 6px;
+    margin-bottom: 30px;
+}
+
+.user-controls input{
+    margin-top: 20px;
+    margin: 5px;
+    width: 500px;
+}
+
+.user-controls select{
+    margin: 5px;
+    width: 300px;
+}
+/* Responsive */
+
+@media screen and (max-width:480px){
+    .user-controls{
+        width: 95%; 
+        height: auto;
+    }
+
+    .user-controls input{
+        width: 90%;  
+    }
+
+    .user-controls select{
+        width: 90%; 
+    }
+}

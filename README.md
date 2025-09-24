@@ -1,3 +1,68 @@
+User Management Dashboard 
+
+React.js application 
+
+I built for managing users
+
+which I have used view, add, edit, delete, search, filter, sort, and paginate
+
+I used the JSONPlaceholder API to simulate backend operations.
+
+What the App Does 
+
+Shows a list of users with their First Name, Last Name, Email, and Department.
+
+Lets you add a new user using a form.
+
+Lets you edit existing user details.
+
+Lets you delete a user from the list.
+
+Provides a search bar to quickly find users.
+
+Allows filtering users by First Name, Last Name, Email, or Department.
+
+Users can be sorted alphabetically by any column.
+
+Includes pagination with 10, 25, 50, or 100 users per page.
+
+Fully responsive design for mobile and desktop screens.
+
+Basic error handling and form validation to prevent empty inputs. 
+
+
+Technologies Used
+
+React.js for frontend
+
+CSS for styling
+
+JSONPlaceholder API for backend simulation
+
+React hooks (useState and useEffect) for state management 
+
+
+Go into the project folder 
+
+cd user-dashboard
+
+
+
+
+Install dependencies:
+
+npm install 
+
+
+Start the project:
+
+npm start
+
+
+Start the project:
+
+http://localhost:3000
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
